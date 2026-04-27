@@ -61,4 +61,4 @@
 - Issues：https://gitcode.com/cann/cann-competitions/issues
 
 ## 🙏 致谢
-感谢所有参与 CANN 开源社区竞赛的开发者和贡献者！
+感谢所有参与 CANN 开源社区竞赛的开发者和贡献者！Speed test for Quickdraw badge
